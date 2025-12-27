@@ -58,49 +58,113 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Random Lunch')),
+      appBar: AppBar(
+        title: const Text('🍽️ Random Lunch'),
+        elevation: 0,
+        centerTitle: true,
+      ),
       body: SingleChildScrollView(
-        padding: const EdgeInsets.all(16.0),
+        padding: const EdgeInsets.all(20.0),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const SizedBox(height: 40),
-            Text(
-              'Login',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            const SizedBox(height: 40),
-            TextField(
-              controller: _usernameController,
-              decoration: const InputDecoration(
-                labelText: 'Username',
-                border: OutlineInputBorder(),
-                hintText: 'Enter your name',
+            const SizedBox(height: 60),
+            // App Logo/Icon
+            Container(
+              padding: const EdgeInsets.all(24),
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [Colors.green.shade600, Colors.green.shade400],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+                ),
+                shape: BoxShape.circle,
               ),
-              enabled: !_isLoading,
-              onSubmitted: (_) => _isLoading ? null : _login(),
+              child: const Icon(
+                Icons.restaurant,
+                size: 64,
+                color: Colors.white,
+              ),
             ),
-            const SizedBox(height: 30),
-            _isLoading
-                ? const CircularProgressIndicator()
-                : SizedBox(
-                    width: double.infinity,
-                    child: ElevatedButton(
-                      onPressed: _login,
-                      style: ElevatedButton.styleFrom(
-                        padding: const EdgeInsets.symmetric(vertical: 15),
-                      ),
-                      child: const Text('Login'),
-                    ),
-                  ),
-            const SizedBox(height: 30),
-            const Divider(),
-            const SizedBox(height: 20),
+            const SizedBox(height: 32),
             Text(
-              'Available Users:',
-              style: Theme.of(context).textTheme.titleMedium,
+              'Welcome to Random Lunch',
+              style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
+              textAlign: TextAlign.center,
             ),
-            const SizedBox(height: 15),
+            const SizedBox(height: 12),
+            Text(
+              'Find your perfect lunch match today',
+              style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                color: Colors.grey.shade600,
+              ),
+              textAlign: TextAlign.center,
+            ),
+            const SizedBox(height: 40),
+
+            // Login Form
+            Card(
+              elevation: 4,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.all(24.0),
+                child: Column(
+                  children: [
+                    TextField(
+                      controller: _usernameController,
+                      decoration: InputDecoration(
+                        labelText: 'Username',
+                        hintText: 'Enter your name',
+                        border: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(8),
+                        ),
+                        focusedBorder: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(8),
+                          borderSide: BorderSide(
+                            color: Colors.green.shade600,
+                            width: 2,
+                          ),
+                        ),
+                        prefixIcon: const Icon(Icons.person),
+                      ),
+                      enabled: !_isLoading,
+                      onSubmitted: (_) => _isLoading ? null : _login(),
+                    ),
+                    const SizedBox(height: 24),
+                    _isLoading
+                        ? const CircularProgressIndicator()
+                        : SizedBox(
+                            width: double.infinity,
+                            child: ElevatedButton.icon(
+                              onPressed: _login,
+                              icon: const Icon(Icons.login),
+                              label: const Text('Login'),
+                              style: ElevatedButton.styleFrom(
+                                padding: const EdgeInsets.symmetric(vertical: 16),
+                                backgroundColor: Colors.green,
+                              ),
+                            ),
+                          ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 32),
+
+            // Demo Users
+            const Divider(),
+            const SizedBox(height: 16),
+            Text(
+              'Quick Demo Login:',
+              style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 12),
             FutureBuilder<List<String>>(
               future: _getAvailableUsernames(),
               builder: (context, snapshot) {
@@ -115,18 +179,26 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   spacing: 8,
                   runSpacing: 8,
                   children: usernames.map((username) {
-                    return ActionChip(
+                    return FilterChip(
                       label: Text(username),
-                      onPressed: _isLoading
+                      onSelected: _isLoading
                           ? null
-                          : () {
+                          : (_) {
                               _usernameController.text = username;
                             },
+                      selected: _usernameController.text == username,
+                      selectedColor: Colors.green.shade100,
+                      side: BorderSide(
+                        color: _usernameController.text == username
+                            ? Colors.green.shade600
+                            : Colors.grey.shade300,
+                      ),
                     );
                   }).toList(),
                 );
               },
             ),
+            const SizedBox(height: 40),
           ],
         ),
       ),

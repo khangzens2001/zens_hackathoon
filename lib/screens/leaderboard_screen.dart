@@ -10,22 +10,106 @@ class LeaderboardScreen extends ConsumerWidget {
     final leaderboardAsync = ref.watch(leaderboardProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Leaderboard')),
+      appBar: AppBar(
+        title: const Text('🏆 Leaderboard'),
+        elevation: 0,
+        centerTitle: true,
+      ),
       body: leaderboardAsync.when(
         data: (entries) {
           if (entries.isEmpty) {
-            return const Center(child: Text('No points yet!'));
+            return Center(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Icon(Icons.emoji_events_outlined, size: 64, color: Colors.grey.shade400),
+                  const SizedBox(height: 16),
+                  Text(
+                    'No points yet!',
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    'Join lunch events to earn points',
+                    style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                      color: Colors.grey,
+                    ),
+                  ),
+                ],
+              ),
+            );
           }
+          
           return ListView.builder(
+            padding: const EdgeInsets.all(16),
             itemCount: entries.length,
             itemBuilder: (context, index) {
               final entry = entries[index];
-              return ListTile(
-                leading: CircleAvatar(child: Text('${index + 1}')),
-                title: Text(entry.key), // User ID for MVP. Ideally fetch name.
-                trailing: Text(
-                  '${entry.value} pts',
-                  style: const TextStyle(fontWeight: FontWeight.bold),
+              final isTopThree = index < 3;
+              
+              return Container(
+                margin: const EdgeInsets.only(bottom: 12),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(12),
+                  gradient: isTopThree
+                      ? LinearGradient(
+                          colors: _getMedalGradient(index),
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                        )
+                      : null,
+                  color: isTopThree ? null : Colors.grey.shade50,
+                ),
+                child: ListTile(
+                  contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                  leading: Container(
+                    width: 50,
+                    height: 50,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: isTopThree ? Colors.white : Colors.grey.shade200,
+                    ),
+                    child: Center(
+                      child: isTopThree
+                          ? Text(
+                              _getMedalEmoji(index),
+                              style: const TextStyle(fontSize: 28),
+                            )
+                          : Text(
+                              '${index + 1}',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .titleMedium
+                                  ?.copyWith(
+                                    fontWeight: FontWeight.bold,
+                                    color: Colors.grey.shade600,
+                                  ),
+                            ),
+                    ),
+                  ),
+                  title: Text(
+                    entry.key,
+                    style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                      fontWeight: FontWeight.bold,
+                      color: isTopThree ? Colors.white : Colors.black,
+                    ),
+                  ),
+                  trailing: Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                    decoration: BoxDecoration(
+                      color: isTopThree
+                          ? Colors.white.withOpacity(0.3)
+                          : Colors.green.shade50,
+                      borderRadius: BorderRadius.circular(20),
+                    ),
+                    child: Text(
+                      '${entry.value} pts',
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                        fontWeight: FontWeight.bold,
+                        color: isTopThree ? Colors.white : Colors.green.shade700,
+                      ),
+                    ),
+                  ),
                 ),
               );
             },
@@ -35,6 +119,32 @@ class LeaderboardScreen extends ConsumerWidget {
         error: (e, _) => Center(child: Text('Error: $e')),
       ),
     );
+  }
+
+  String _getMedalEmoji(int index) {
+    switch (index) {
+      case 0:
+        return '🥇';
+      case 1:
+        return '🥈';
+      case 2:
+        return '🥉';
+      default:
+        return '';
+    }
+  }
+
+  List<Color> _getMedalGradient(int index) {
+    switch (index) {
+      case 0:
+        return [Colors.amber.shade600, Colors.amber.shade400];
+      case 1:
+        return [Colors.grey.shade500, Colors.grey.shade300];
+      case 2:
+        return [Colors.orange.shade600, Colors.orange.shade400];
+      default:
+        return [Colors.grey.shade400, Colors.grey.shade200];
+    }
   }
 }
 
