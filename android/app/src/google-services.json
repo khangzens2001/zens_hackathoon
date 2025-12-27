@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "55151644036",
+    "firebase_url": "https://zens-hackathoon-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "zens-hackathoon",
+    "storage_bucket": "zens-hackathoon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55151644036:android:3563f6915a7c69ac95a1d1",
+        "android_client_info": {
+          "package_name": "com.example.eat_clean"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJbgdbsV3DCtP4bGvxRfQVTrsX_Co5ywk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

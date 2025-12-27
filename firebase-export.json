@@ -1,0 +1,540 @@
+{
+  "events": {
+    "2025-12-27": {
+      "date": "2025-12-27",
+      "participants": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "7": true,
+        "9": true,
+        "10": true,
+        "P0z2KlkH51SPcF52s6s1cGfVy7P2": true,
+        "user1": true,
+        "user2": true,
+        "user3": true,
+        "user4": true,
+        "user5": true
+      },
+      "status": "matched"
+    },
+    "2025-12-28": {
+      "date": "2025-12-28",
+      "participants": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "6": true,
+        "8": true
+      },
+      "status": "matched"
+    },
+    "2025-12-29": {
+      "date": "2025-12-29",
+      "participants": {
+        "2": true,
+        "4": true,
+        "7": true,
+        "9": true,
+        "10": true
+      },
+      "status": "matched"
+    },
+    "2025-12-30": {
+      "date": "2025-12-30",
+      "participants": {
+        "1": true,
+        "2": true,
+        "5": true,
+        "6": true
+      },
+      "status": "pending"
+    },
+    "2025-12-31": {
+      "date": "2025-12-31",
+      "participants": {
+        "1": true,
+        "3": true,
+        "4": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": true
+      },
+      "status": "matched"
+    },
+    "2026-01-01": {
+      "date": "2026-01-01",
+      "participants": {
+        "2": true,
+        "5": true,
+        "6": true,
+        "user1": true,
+        "user4": true
+      },
+      "status": "matched"
+    },
+    "2026-01-02": {
+      "date": "2026-01-02",
+      "participants": {
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "9": true,
+        "10": true
+      },
+      "status": "matched"
+    },
+    "2026-01-03": {
+      "date": "2026-01-03",
+      "participants": {
+        "5": true,
+        "7": true,
+        "8": true,
+        "user2": true,
+        "user3": true,
+        "user5": true
+      },
+      "status": "pending"
+    }
+  },
+  "groups": {
+    "g001": {
+      "createdAt": "2025-12-27T10:00:00Z",
+      "date": "2025-12-27",
+      "id": "g001",
+      "members": [
+        "user1",
+        "user2",
+        "user3"
+      ],
+      "restaurantId": "r101",
+      "status": "matched"
+    },
+    "g002": {
+      "createdAt": "2025-12-27T10:00:00Z",
+      "date": "2025-12-27",
+      "id": "g002",
+      "members": [
+        "user4",
+        "user5"
+      ],
+      "restaurantId": "r103",
+      "status": "matched"
+    },
+    "group_20251227_203a42": {
+      "date": "2025-12-27",
+      "id": "group_20251227_203a42",
+      "members": [
+        "7",
+        "3",
+        "10",
+        "2",
+        "1",
+        "4"
+      ],
+      "restaurantId": "r105",
+      "status": "created"
+    },
+    "group_20251227_7b2c52": {
+      "date": "2025-12-27",
+      "id": "group_20251227_7b2c52",
+      "members": [
+        "7",
+        "3",
+        "2"
+      ],
+      "restaurantId": "r105",
+      "status": "created"
+    },
+    "group_20251227_bd8900": {
+      "date": "2025-12-27",
+      "id": "group_20251227_bd8900",
+      "members": [
+        "10",
+        "1",
+        "9",
+        "4"
+      ],
+      "restaurantId": "r105",
+      "status": "created"
+    },
+    "group_20251228_a1b2c3": {
+      "date": "2025-12-28",
+      "id": "group_20251228_a1b2c3",
+      "members": [
+        "1",
+        "3",
+        "5"
+      ],
+      "restaurantId": "r107",
+      "status": "matched"
+    },
+    "group_20251228_d4e5f6": {
+      "date": "2025-12-28",
+      "id": "group_20251228_d4e5f6",
+      "members": [
+        "6",
+        "8"
+      ],
+      "restaurantId": "r109",
+      "status": "created"
+    },
+    "group_20251229_g7h8i9": {
+      "date": "2025-12-29",
+      "id": "group_20251229_g7h8i9",
+      "members": [
+        "2",
+        "4",
+        "7",
+        "9"
+      ],
+      "restaurantId": "r102",
+      "status": "matched"
+    },
+    "group_20251229_j0k1l2": {
+      "date": "2025-12-29",
+      "id": "group_20251229_j0k1l2",
+      "members": [
+        "10"
+      ],
+      "restaurantId": "r101",
+      "status": "pending"
+    },
+    "group_20251231_m3n4o5": {
+      "date": "2025-12-31",
+      "id": "group_20251231_m3n4o5",
+      "members": [
+        "1",
+        "3",
+        "7",
+        "10"
+      ],
+      "restaurantId": "r105",
+      "status": "matched"
+    },
+    "group_20251231_p6q7r8": {
+      "date": "2025-12-31",
+      "id": "group_20251231_p6q7r8",
+      "members": [
+        "4",
+        "8",
+        "9"
+      ],
+      "restaurantId": "r106",
+      "status": "matched"
+    },
+    "group_20260101_s9t0u1": {
+      "date": "2026-01-01",
+      "id": "group_20260101_s9t0u1",
+      "members": [
+        "2",
+        "5",
+        "user1",
+        "user4"
+      ],
+      "restaurantId": "r108",
+      "status": "matched"
+    },
+    "group_20260101_v2w3x4": {
+      "date": "2026-01-01",
+      "id": "group_20260101_v2w3x4",
+      "members": [
+        "6"
+      ],
+      "restaurantId": "r104",
+      "status": "pending"
+    }
+  },
+  "points": {
+    "1": 20,
+    "2": 15,
+    "3": 18,
+    "4": 12,
+    "5": 10,
+    "6": 8,
+    "7": 25,
+    "8": 14,
+    "9": 16,
+    "10": 22
+  },
+  "restaurants": {
+    "r101": {
+      "address": "123 Lê Lợi, Quận 1, TP.HCM",
+      "id": "r101",
+      "location": {
+        "lat": 10.7732,
+        "lng": 106.6981
+      },
+      "name": "Phở Bò Gia Truyền",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 06:00 – 22:00"
+        ]
+      },
+      "phoneNumber": "+84 901 234 567",
+      "priceLevel": 2,
+      "rating": 4.5,
+      "totalReviews": 320,
+      "types": [
+        "restaurant",
+        "vietnamese_food",
+        "pho"
+      ]
+    },
+    "r102": {
+      "address": "45 Nguyễn Trãi, Quận 5, TP.HCM",
+      "id": "r102",
+      "location": {
+        "lat": 10.7543,
+        "lng": 106.6661
+      },
+      "name": "Bún Chả Hà Nội 36",
+      "openingHours": {
+        "openNow": false,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 07:00 – 21:00"
+        ]
+      },
+      "phoneNumber": "+84 912 345 678",
+      "priceLevel": 2,
+      "rating": 4.3,
+      "totalReviews": 210,
+      "types": [
+        "restaurant",
+        "vietnamese_food",
+        "bun_cha"
+      ]
+    },
+    "r103": {
+      "address": "78 Điện Biên Phủ, Bình Thạnh, TP.HCM",
+      "id": "r103",
+      "location": {
+        "lat": 10.8019,
+        "lng": 106.7106
+      },
+      "name": "Cơm Tấm Sài Gòn",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 06:30 – 23:00"
+        ]
+      },
+      "phoneNumber": "+84 934 567 890",
+      "priceLevel": 1,
+      "rating": 4.6,
+      "totalReviews": 540,
+      "types": [
+        "restaurant",
+        "com_tam"
+      ]
+    },
+    "r104": {
+      "address": "15 Nguyễn Huệ, Quận 1, TP.HCM",
+      "id": "r104",
+      "location": {
+        "lat": 10.7745,
+        "lng": 106.7033
+      },
+      "name": "Pizza Italiano",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 10:00 – 22:00"
+        ]
+      },
+      "phoneNumber": "+84 965 111 222",
+      "priceLevel": 3,
+      "rating": 4.2,
+      "totalReviews": 180,
+      "types": [
+        "restaurant",
+        "italian_food",
+        "pizza"
+      ]
+    },
+    "r105": {
+      "address": "200 Võ Văn Tần, Quận 3, TP.HCM",
+      "id": "r105",
+      "location": {
+        "lat": 10.7812,
+        "lng": 106.6924
+      },
+      "name": "Lẩu Hải Sản Biển Đông",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 15:00 – 23:30"
+        ]
+      },
+      "phoneNumber": "+84 977 888 999",
+      "priceLevel": 3,
+      "rating": 4.4,
+      "totalReviews": 260,
+      "types": [
+        "restaurant",
+        "seafood",
+        "hotpot"
+      ]
+    },
+    "r106": {
+      "address": "12 Phan Xích Long, Phú Nhuận, TP.HCM",
+      "id": "r106",
+      "location": {
+        "lat": 10.7984,
+        "lng": 106.6827
+      },
+      "name": "Gà Rán Crispy",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 09:00 – 22:00"
+        ]
+      },
+      "phoneNumber": "+84 933 222 333",
+      "priceLevel": 2,
+      "rating": 4.1,
+      "totalReviews": 150,
+      "types": [
+        "restaurant",
+        "fast_food"
+      ]
+    },
+    "r107": {
+      "address": "90 Cách Mạng Tháng 8, Quận 10, TP.HCM",
+      "id": "r107",
+      "location": {
+        "lat": 10.7729,
+        "lng": 106.6672
+      },
+      "name": "Quán Chay An Lạc",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 07:00 – 20:00"
+        ]
+      },
+      "phoneNumber": "+84 988 444 555",
+      "priceLevel": 1,
+      "rating": 4.7,
+      "totalReviews": 410,
+      "types": [
+        "restaurant",
+        "vegetarian"
+      ]
+    },
+    "r108": {
+      "address": "55 Lý Tự Trọng, Quận 1, TP.HCM",
+      "id": "r108",
+      "location": {
+        "lat": 10.7765,
+        "lng": 106.7012
+      },
+      "name": "Sushi Tokyo",
+      "openingHours": {
+        "openNow": false,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 11:00 – 22:30"
+        ]
+      },
+      "phoneNumber": "+84 911 666 777",
+      "priceLevel": 4,
+      "rating": 4.6,
+      "totalReviews": 295,
+      "types": [
+        "restaurant",
+        "japanese_food",
+        "sushi"
+      ]
+    },
+    "r109": {
+      "address": "10 Tôn Thất Thiệp, Quận 1, TP.HCM",
+      "id": "r109",
+      "location": {
+        "lat": 10.7721,
+        "lng": 106.7045
+      },
+      "name": "Café Rooftop Chill",
+      "openingHours": {
+        "openNow": true,
+        "weekdayText": [
+          "Thứ 2 - Chủ nhật: 08:00 – 23:00"
+        ]
+      },
+      "phoneNumber": "+84 900 111 444",
+      "priceLevel": 2,
+      "rating": 4,
+      "totalReviews": 120,
+      "types": [
+        "cafe",
+        "coffee"
+      ]
+    }
+  },
+  "users": [
+    null,
+    {
+      "favourite": "Thích ăn phở bò buổi sáng và quán có không gian yên tĩnh",
+      "id": 1,
+      "name": "Lê Văn A",
+      "role": "Mobile Developer"
+    },
+    {
+      "favourite": "Ưu tiên quán sạch sẽ, món ăn ổn định và giá hợp lý",
+      "id": 2,
+      "name": "Lê Văn B",
+      "role": "QA Engineer"
+    },
+    {
+      "favourite": "Thường chọn quán phù hợp họp nhóm, không gian rộng",
+      "id": 3,
+      "name": "Lê Minh Châu",
+      "role": "Project Manager"
+    },
+    {
+      "favourite": "Thích quán ăn nhanh, phục vụ lẹ vào giờ nghỉ trưa",
+      "id": 4,
+      "name": "Phạm Quốc Dũng",
+      "role": "Backend Developer"
+    },
+    {
+      "favourite": "Thích quán có decor đẹp, đồ ăn trình bày bắt mắt",
+      "id": 5,
+      "name": "Hoàng Thị Em",
+      "role": "UI/UX Designer"
+    },
+    {
+      "favourite": "Ưu tiên quán mở khuya hoặc 24/7",
+      "id": 6,
+      "name": "Vũ Thanh Phong",
+      "role": "DevOps Engineer"
+    },
+    {
+      "favourite": "Thích quán chay hoặc đồ ăn ít dầu mỡ",
+      "id": 7,
+      "name": "Đặng Hữu Giang",
+      "role": "Data Analyst"
+    },
+    {
+      "favourite": "Chọn quán phù hợp tiếp khách và ăn trưa công ty",
+      "id": 8,
+      "name": "Bùi Ngọc Hạnh",
+      "role": "HR Manager"
+    },
+    {
+      "favourite": "Thích café có wifi mạnh để làm việc",
+      "id": 9,
+      "name": "Ngô Tuấn Kiệt",
+      "role": "Frontend Developer"
+    },
+    {
+      "favourite": "Ưu tiên nhà hàng chất lượng cao cho gặp gỡ đối tác",
+      "id": 10,
+      "name": "Đỗ Mỹ Linh",
+      "role": "CTO"
+    }
+  ]
+}

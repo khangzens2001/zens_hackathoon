@@ -1,0 +1,106 @@
+name: eat_clean
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.5+6
+
+environment:
+  sdk: ^3.8.1
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  get: ^4.7.2
+  path: ^1.9.1
+  intl: ^0.20.2
+  logger: ^2.5.0
+  share_plus: ^10.1.4
+  file_picker: ^10.1.9
+  url_launcher: ^6.3.1
+  path_provider: ^2.1.5
+  flutter_flavorizr: ^2.2.3
+  shared_preferences: ^2.3.4
+  permission_handler: ^12.0.1
+  smooth_page_indicator: ^1.2.0+3
+  
+  # State Management & Utils
+  flutter_riverpod: ^2.5.1
+  uuid: ^4.4.0
+  json_annotation: ^4.9.0
+  equatable: ^2.0.5
+
+  #firebase service
+  firebase_core: 
+  firebase_auth: 
+  firebase_database: 
+  firebase_remote_config: 
+  firebase_crashlytics: 
+  firebase_analytics:
+
+  # easy_ads_flutter:
+  #   git:
+  #     url: git@github.com:rithamto/Easy_ads.git
+  #     ref: master
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.2
+  flutter_lints: ^4.0.0
+  flutter_native_splash: ^2.4.4
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+  mockito: ^5.4.4
+
+# dart run flutter_native_splash:create ./pubspec.yaml
+flutter_native_splash:
+  android: true
+  ios: true
+  web: false
+  fullscreen: true
+  color: "#FFFFFF"
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: "#99F2C8"
+  adaptive_icon_foreground: "assets/images/splash_img.png"
+  image_path: "assets/images/splash_img.png"
+
+# dart run flutter_flavorizr
+flavorizr:
+  ide: "vscode"
+  flavors:
+    dev:
+      app:
+        name: "Eat Clean"
+
+      android:
+        applicationId: "com.rithamto.eat.clean"
+        resValues:
+          ads_app_id:
+            type: "string"
+            value: "ca-app-pub-3940256099942544~3347511713"
+        firebase:
+          config: ".firebase/dev/google-services.json"
+
+    prod:
+      app:
+        name: "Eat Clean"
+
+      android:
+        applicationId: "com.rithamto.eat.clean"
+        resValues:
+          ads_app_id:
+            type: "string"
+            value: "ca-app-pub-3940256099942544~3347511713"
+        firebase:
+          config: ".firebase/prod/google-services.json"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/svg/

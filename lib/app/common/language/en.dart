@@ -1,0 +1,35 @@
+// ignore_for_file: equal_keys_in_map
+
+import 'package:eat_clean/app/common/language/l.dart';
+
+Map<String, String> enLanguagePackage = {
+  L.language: "Language",
+  L.nextBtn: "Next",
+  L.getStarted: "Get Started",
+  L.titleBoarding1: "Text to Sound",
+  L.contentBoarding1: "Easily convert text into unique sounds.",
+  L.titleBoarding2: "Create Asmr Sounds",
+  L.contentBoarding2: "Craft soothing ASMR sounds effortlessly.",
+  L.titleBoarding3: "Edit Audio",
+  L.contentBoarding3: "Easily edit and enhance your audio creations.",
+  L.textToSound: "Text to sound",
+  L.typePrompt: "Type your prompt here",
+  L.duration: "Duration",
+  L.generate: "Generate",
+  L.result: "Result",
+  L.error: "Error",
+  L.fileSupportErro: "File format not supported",
+  L.mergeAudio: "Merge Audio",
+  L.trimAudio: "Trim Audio",
+  L.pickAFile: "Pick a file",
+  L.backToHome: "Back to Home",
+  L.fileExtension: "File extension",
+  L.pickFiles: "Pick files",
+  L.prompt: "Prompt",
+  L.history: "History",
+  L.createdAt: "Created at",
+  L.areYouSureToDeleteThisItem: "Are you sure you want to delete this item?",
+  L.yes: "Yes",
+  L.cancel: "Cancel",
+  L.textToSpeech: "Text to Speech",
+};
